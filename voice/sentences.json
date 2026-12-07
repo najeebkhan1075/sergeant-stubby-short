@@ -1,0 +1,119 @@
+{
+ "full_duration": 64.668625,
+ "sentence_sum_raw": 67.35,
+ "scale": 0.9601874536005941,
+ "sentences": [
+  {
+   "sentence": "A stray dog was promoted to sergeant after catching a spy with his teeth.",
+   "start": 0.0,
+   "end": 3.914,
+   "duration": 3.914,
+   "words": 14
+  },
+  {
+   "sentence": "In July nineteen seventeen, Stubby wandered into the one hundred and second Infantry's training camp at Yale.",
+   "start": 3.914,
+   "end": 9.136,
+   "duration": 5.222,
+   "words": 17
+  },
+  {
+   "sentence": "Dogs were banned, but he learned the drills, the bugle calls, and a salute with his right paw.",
+   "start": 9.136,
+   "end": 13.363,
+   "duration": 4.227,
+   "words": 18
+  },
+  {
+   "sentence": "When the regiment sailed for France, Private Conroy smuggled him aboard and hid him in the coal bin.",
+   "start": 13.363,
+   "end": 18.244,
+   "duration": 4.881,
+   "words": 18
+  },
+  {
+   "sentence": "Caught on deck, Stubby saluted the commanding officer, and was allowed to stay.",
+   "start": 18.244,
+   "end": 21.93,
+   "duration": 3.686,
+   "words": 13
+  },
+  {
+   "sentence": "In the trenches, after recovering from gas, he could smell even the faintest trace of it.",
+   "start": 21.93,
+   "end": 26.384,
+   "duration": 4.454,
+   "words": 16
+  },
+  {
+   "sentence": "He warned of gas and incoming shells, racing barking through the trench and waking everyone in time.",
+   "start": 26.384,
+   "end": 30.81,
+   "duration": 4.426,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, Stubby had the best nose in the regiment.",
+   "start": 30.81,
+   "end": 33.102,
+   "duration": 2.292,
+   "words": 9
+  },
+  {
+   "sentence": "Unluckily for one German spy, he also had teeth.",
+   "start": 33.102,
+   "end": 36.02,
+   "duration": 2.918,
+   "words": 9
+  },
+  {
+   "sentence": "He chased the spy mapping their trenches, grabbed his legs, and held him until soldiers arrived.",
+   "start": 36.02,
+   "end": 40.418,
+   "duration": 4.397,
+   "words": 16
+  },
+  {
+   "sentence": "It is like a smoke alarm that can run.",
+   "start": 40.418,
+   "end": 42.596,
+   "duration": 2.178,
+   "words": 9
+  },
+  {
+   "sentence": "His nose spotted danger early, and his bark gave everyone time to act.",
+   "start": 42.596,
+   "end": 46.339,
+   "duration": 3.743,
+   "words": 13
+  },
+  {
+   "sentence": "Wounded twice, Stubby recovered, comforted soldiers in hospital, and returned to duty across seventeen battles.",
+   "start": 46.339,
+   "end": 51.59,
+   "duration": 5.251,
+   "words": 15
+  },
+  {
+   "sentence": "After the war he led parades, wore a blanket of medals, and met three presidents.",
+   "start": 51.59,
+   "end": 55.988,
+   "duration": 4.397,
+   "words": 15
+  },
+  {
+   "sentence": "Stubby died in nineteen twenty-six, but his medal blanket still rests at the Smithsonian.",
+   "start": 55.988,
+   "end": 60.556,
+   "duration": 4.568,
+   "words": 14
+  },
+  {
+   "sentence": "The stray nobody was allowed to keep had become the soldier everybody saluted.",
+   "start": 60.556,
+   "end": 64.669,
+   "duration": 4.113,
+   "words": 13
+  }
+ ]
+}

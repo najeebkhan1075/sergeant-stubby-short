@@ -1,0 +1,4 @@
+# Sergeant Stubby short
+Queue-3 #19 cartoon 3D short: Sergeant Stubby, WWI — stray dog adopted by the 102nd Infantry at Yale 1917, smuggled to France in a coal bin, saluted the CO, warned of gas and shells, caught a German spy by the legs, promoted sergeant, wounded/recovered, medal blanket, parades, met three presidents, died 1926, blanket at the Smithsonian. Smoke-alarm-that-can-run analogy. Uplifting, war gentle, no graphic detail.
+Composition SergeantStubbyShort, 1941 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/sergeant-stubby-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/sergeant-stubby-short (no workflow files in repo push).

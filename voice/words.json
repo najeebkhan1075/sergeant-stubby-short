@@ -1,0 +1,1132 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.092
+ },
+ {
+  "word": "stray",
+  "start": 0.132,
+  "end": 0.407
+ },
+ {
+  "word": "dog",
+  "start": 0.447,
+  "end": 0.63
+ },
+ {
+  "word": "was",
+  "start": 0.67,
+  "end": 0.854
+ },
+ {
+  "word": "promoted",
+  "start": 0.894,
+  "end": 1.307
+ },
+ {
+  "word": "to",
+  "start": 1.347,
+  "end": 1.484
+ },
+ {
+  "word": "sergeant",
+  "start": 1.524,
+  "end": 1.937
+ },
+ {
+  "word": "after",
+  "start": 1.977,
+  "end": 2.252
+ },
+ {
+  "word": "catching",
+  "start": 2.292,
+  "end": 2.705
+ },
+ {
+  "word": "a",
+  "start": 2.745,
+  "end": 2.837
+ },
+ {
+  "word": "spy",
+  "start": 2.877,
+  "end": 3.06
+ },
+ {
+  "word": "with",
+  "start": 3.1,
+  "end": 3.329
+ },
+ {
+  "word": "his",
+  "start": 3.369,
+  "end": 3.553
+ },
+ {
+  "word": "teeth.",
+  "start": 3.593,
+  "end": 3.914
+ },
+ {
+  "word": "In",
+  "start": 3.914,
+  "end": 4.039
+ },
+ {
+  "word": "July",
+  "start": 4.079,
+  "end": 4.287
+ },
+ {
+  "word": "nineteen",
+  "start": 4.327,
+  "end": 4.702
+ },
+ {
+  "word": "seventeen,",
+  "start": 4.742,
+  "end": 5.2
+ },
+ {
+  "word": "Stubby",
+  "start": 5.24,
+  "end": 5.532
+ },
+ {
+  "word": "wandered",
+  "start": 5.572,
+  "end": 5.947
+ },
+ {
+  "word": "into",
+  "start": 5.987,
+  "end": 6.195
+ },
+ {
+  "word": "the",
+  "start": 6.235,
+  "end": 6.402
+ },
+ {
+  "word": "one",
+  "start": 6.442,
+  "end": 6.608
+ },
+ {
+  "word": "hundred",
+  "start": 6.648,
+  "end": 6.982
+ },
+ {
+  "word": "and",
+  "start": 7.022,
+  "end": 7.188
+ },
+ {
+  "word": "second",
+  "start": 7.228,
+  "end": 7.52
+ },
+ {
+  "word": "Infantry's",
+  "start": 7.56,
+  "end": 8.018
+ },
+ {
+  "word": "training",
+  "start": 8.058,
+  "end": 8.433
+ },
+ {
+  "word": "camp",
+  "start": 8.473,
+  "end": 8.681
+ },
+ {
+  "word": "at",
+  "start": 8.721,
+  "end": 8.846
+ },
+ {
+  "word": "Yale.",
+  "start": 8.886,
+  "end": 9.136
+ },
+ {
+  "word": "Dogs",
+  "start": 9.136,
+  "end": 9.323
+ },
+ {
+  "word": "were",
+  "start": 9.363,
+  "end": 9.55
+ },
+ {
+  "word": "banned,",
+  "start": 9.59,
+  "end": 9.888
+ },
+ {
+  "word": "but",
+  "start": 9.928,
+  "end": 10.078
+ },
+ {
+  "word": "he",
+  "start": 10.118,
+  "end": 10.23
+ },
+ {
+  "word": "learned",
+  "start": 10.27,
+  "end": 10.568
+ },
+ {
+  "word": "the",
+  "start": 10.608,
+  "end": 10.758
+ },
+ {
+  "word": "drills,",
+  "start": 10.798,
+  "end": 11.096
+ },
+ {
+  "word": "the",
+  "start": 11.136,
+  "end": 11.286
+ },
+ {
+  "word": "bugle",
+  "start": 11.326,
+  "end": 11.55
+ },
+ {
+  "word": "calls,",
+  "start": 11.59,
+  "end": 11.851
+ },
+ {
+  "word": "and",
+  "start": 11.891,
+  "end": 12.04
+ },
+ {
+  "word": "a",
+  "start": 12.08,
+  "end": 12.155
+ },
+ {
+  "word": "salute",
+  "start": 12.195,
+  "end": 12.456
+ },
+ {
+  "word": "with",
+  "start": 12.496,
+  "end": 12.683
+ },
+ {
+  "word": "his",
+  "start": 12.723,
+  "end": 12.872
+ },
+ {
+  "word": "right",
+  "start": 12.912,
+  "end": 13.136
+ },
+ {
+  "word": "paw.",
+  "start": 13.176,
+  "end": 13.363
+ },
+ {
+  "word": "When",
+  "start": 13.363,
+  "end": 13.571
+ },
+ {
+  "word": "the",
+  "start": 13.611,
+  "end": 13.777
+ },
+ {
+  "word": "regiment",
+  "start": 13.817,
+  "end": 14.192
+ },
+ {
+  "word": "sailed",
+  "start": 14.232,
+  "end": 14.523
+ },
+ {
+  "word": "for",
+  "start": 14.563,
+  "end": 14.729
+ },
+ {
+  "word": "France,",
+  "start": 14.769,
+  "end": 15.102
+ },
+ {
+  "word": "Private",
+  "start": 15.142,
+  "end": 15.475
+ },
+ {
+  "word": "Conroy",
+  "start": 15.515,
+  "end": 15.806
+ },
+ {
+  "word": "smuggled",
+  "start": 15.846,
+  "end": 16.22
+ },
+ {
+  "word": "him",
+  "start": 16.26,
+  "end": 16.427
+ },
+ {
+  "word": "aboard",
+  "start": 16.467,
+  "end": 16.758
+ },
+ {
+  "word": "and",
+  "start": 16.798,
+  "end": 16.964
+ },
+ {
+  "word": "hid",
+  "start": 17.004,
+  "end": 17.171
+ },
+ {
+  "word": "him",
+  "start": 17.211,
+  "end": 17.377
+ },
+ {
+  "word": "in",
+  "start": 17.417,
+  "end": 17.542
+ },
+ {
+  "word": "the",
+  "start": 17.582,
+  "end": 17.748
+ },
+ {
+  "word": "coal",
+  "start": 17.788,
+  "end": 17.996
+ },
+ {
+  "word": "bin.",
+  "start": 18.036,
+  "end": 18.244
+ },
+ {
+  "word": "Caught",
+  "start": 18.244,
+  "end": 18.525
+ },
+ {
+  "word": "on",
+  "start": 18.565,
+  "end": 18.685
+ },
+ {
+  "word": "deck,",
+  "start": 18.725,
+  "end": 18.965
+ },
+ {
+  "word": "Stubby",
+  "start": 19.005,
+  "end": 19.286
+ },
+ {
+  "word": "saluted",
+  "start": 19.326,
+  "end": 19.646
+ },
+ {
+  "word": "the",
+  "start": 19.686,
+  "end": 19.847
+ },
+ {
+  "word": "commanding",
+  "start": 19.887,
+  "end": 20.328
+ },
+ {
+  "word": "officer,",
+  "start": 20.368,
+  "end": 20.728
+ },
+ {
+  "word": "and",
+  "start": 20.768,
+  "end": 20.929
+ },
+ {
+  "word": "was",
+  "start": 20.969,
+  "end": 21.129
+ },
+ {
+  "word": "allowed",
+  "start": 21.169,
+  "end": 21.489
+ },
+ {
+  "word": "to",
+  "start": 21.529,
+  "end": 21.65
+ },
+ {
+  "word": "stay.",
+  "start": 21.69,
+  "end": 21.93
+ },
+ {
+  "word": "In",
+  "start": 21.93,
+  "end": 22.059
+ },
+ {
+  "word": "the",
+  "start": 22.099,
+  "end": 22.27
+ },
+ {
+  "word": "trenches,",
+  "start": 22.31,
+  "end": 22.738
+ },
+ {
+  "word": "after",
+  "start": 22.778,
+  "end": 23.035
+ },
+ {
+  "word": "recovering",
+  "start": 23.075,
+  "end": 23.546
+ },
+ {
+  "word": "from",
+  "start": 23.586,
+  "end": 23.8
+ },
+ {
+  "word": "gas,",
+  "start": 23.84,
+  "end": 24.054
+ },
+ {
+  "word": "he",
+  "start": 24.094,
+  "end": 24.223
+ },
+ {
+  "word": "could",
+  "start": 24.263,
+  "end": 24.52
+ },
+ {
+  "word": "smell",
+  "start": 24.56,
+  "end": 24.817
+ },
+ {
+  "word": "even",
+  "start": 24.857,
+  "end": 25.071
+ },
+ {
+  "word": "the",
+  "start": 25.111,
+  "end": 25.282
+ },
+ {
+  "word": "faintest",
+  "start": 25.322,
+  "end": 25.708
+ },
+ {
+  "word": "trace",
+  "start": 25.748,
+  "end": 26.005
+ },
+ {
+  "word": "of",
+  "start": 26.045,
+  "end": 26.173
+ },
+ {
+  "word": "it.",
+  "start": 26.213,
+  "end": 26.384
+ },
+ {
+  "word": "He",
+  "start": 26.384,
+  "end": 26.497
+ },
+ {
+  "word": "warned",
+  "start": 26.537,
+  "end": 26.799
+ },
+ {
+  "word": "of",
+  "start": 26.839,
+  "end": 26.952
+ },
+ {
+  "word": "gas",
+  "start": 26.992,
+  "end": 27.142
+ },
+ {
+  "word": "and",
+  "start": 27.182,
+  "end": 27.332
+ },
+ {
+  "word": "incoming",
+  "start": 27.372,
+  "end": 27.709
+ },
+ {
+  "word": "shells,",
+  "start": 27.749,
+  "end": 28.049
+ },
+ {
+  "word": "racing",
+  "start": 28.089,
+  "end": 28.351
+ },
+ {
+  "word": "barking",
+  "start": 28.391,
+  "end": 28.691
+ },
+ {
+  "word": "through",
+  "start": 28.731,
+  "end": 29.031
+ },
+ {
+  "word": "the",
+  "start": 29.071,
+  "end": 29.221
+ },
+ {
+  "word": "trench",
+  "start": 29.261,
+  "end": 29.523
+ },
+ {
+  "word": "and",
+  "start": 29.563,
+  "end": 29.713
+ },
+ {
+  "word": "waking",
+  "start": 29.753,
+  "end": 30.016
+ },
+ {
+  "word": "everyone",
+  "start": 30.056,
+  "end": 30.393
+ },
+ {
+  "word": "in",
+  "start": 30.433,
+  "end": 30.545
+ },
+ {
+  "word": "time.",
+  "start": 30.585,
+  "end": 30.81
+ },
+ {
+  "word": "Luckily,",
+  "start": 30.81,
+  "end": 31.158
+ },
+ {
+  "word": "Stubby",
+  "start": 31.198,
+  "end": 31.469
+ },
+ {
+  "word": "had",
+  "start": 31.509,
+  "end": 31.664
+ },
+ {
+  "word": "the",
+  "start": 31.704,
+  "end": 31.858
+ },
+ {
+  "word": "best",
+  "start": 31.898,
+  "end": 32.092
+ },
+ {
+  "word": "nose",
+  "start": 32.132,
+  "end": 32.325
+ },
+ {
+  "word": "in",
+  "start": 32.365,
+  "end": 32.481
+ },
+ {
+  "word": "the",
+  "start": 32.521,
+  "end": 32.676
+ },
+ {
+  "word": "regiment.",
+  "start": 32.716,
+  "end": 33.102
+ },
+ {
+  "word": "Unluckily",
+  "start": 33.102,
+  "end": 33.633
+ },
+ {
+  "word": "for",
+  "start": 33.673,
+  "end": 33.885
+ },
+ {
+  "word": "one",
+  "start": 33.925,
+  "end": 34.137
+ },
+ {
+  "word": "German",
+  "start": 34.177,
+  "end": 34.548
+ },
+ {
+  "word": "spy,",
+  "start": 34.588,
+  "end": 34.853
+ },
+ {
+  "word": "he",
+  "start": 34.893,
+  "end": 35.052
+ },
+ {
+  "word": "also",
+  "start": 35.092,
+  "end": 35.357
+ },
+ {
+  "word": "had",
+  "start": 35.397,
+  "end": 35.609
+ },
+ {
+  "word": "teeth.",
+  "start": 35.649,
+  "end": 36.02
+ },
+ {
+  "word": "He",
+  "start": 36.02,
+  "end": 36.138
+ },
+ {
+  "word": "chased",
+  "start": 36.178,
+  "end": 36.452
+ },
+ {
+  "word": "the",
+  "start": 36.492,
+  "end": 36.649
+ },
+ {
+  "word": "spy",
+  "start": 36.689,
+  "end": 36.845
+ },
+ {
+  "word": "mapping",
+  "start": 36.885,
+  "end": 37.198
+ },
+ {
+  "word": "their",
+  "start": 37.238,
+  "end": 37.473
+ },
+ {
+  "word": "trenches,",
+  "start": 37.513,
+  "end": 37.905
+ },
+ {
+  "word": "grabbed",
+  "start": 37.945,
+  "end": 38.258
+ },
+ {
+  "word": "his",
+  "start": 38.298,
+  "end": 38.454
+ },
+ {
+  "word": "legs,",
+  "start": 38.494,
+  "end": 38.729
+ },
+ {
+  "word": "and",
+  "start": 38.769,
+  "end": 38.926
+ },
+ {
+  "word": "held",
+  "start": 38.966,
+  "end": 39.162
+ },
+ {
+  "word": "him",
+  "start": 39.202,
+  "end": 39.358
+ },
+ {
+  "word": "until",
+  "start": 39.398,
+  "end": 39.633
+ },
+ {
+  "word": "soldiers",
+  "start": 39.673,
+  "end": 40.026
+ },
+ {
+  "word": "arrived.",
+  "start": 40.066,
+  "end": 40.418
+ },
+ {
+  "word": "It",
+  "start": 40.418,
+  "end": 40.561
+ },
+ {
+  "word": "is",
+  "start": 40.601,
+  "end": 40.744
+ },
+ {
+  "word": "like",
+  "start": 40.784,
+  "end": 41.022
+ },
+ {
+  "word": "a",
+  "start": 41.062,
+  "end": 41.157
+ },
+ {
+  "word": "smoke",
+  "start": 41.197,
+  "end": 41.483
+ },
+ {
+  "word": "alarm",
+  "start": 41.523,
+  "end": 41.809
+ },
+ {
+  "word": "that",
+  "start": 41.849,
+  "end": 42.087
+ },
+ {
+  "word": "can",
+  "start": 42.127,
+  "end": 42.318
+ },
+ {
+  "word": "run.",
+  "start": 42.358,
+  "end": 42.596
+ },
+ {
+  "word": "His",
+  "start": 42.596,
+  "end": 42.78
+ },
+ {
+  "word": "nose",
+  "start": 42.82,
+  "end": 43.05
+ },
+ {
+  "word": "spotted",
+  "start": 43.09,
+  "end": 43.457
+ },
+ {
+  "word": "danger",
+  "start": 43.497,
+  "end": 43.819
+ },
+ {
+  "word": "early,",
+  "start": 43.859,
+  "end": 44.181
+ },
+ {
+  "word": "and",
+  "start": 44.221,
+  "end": 44.405
+ },
+ {
+  "word": "his",
+  "start": 44.445,
+  "end": 44.629
+ },
+ {
+  "word": "bark",
+  "start": 44.669,
+  "end": 44.898
+ },
+ {
+  "word": "gave",
+  "start": 44.938,
+  "end": 45.168
+ },
+ {
+  "word": "everyone",
+  "start": 45.208,
+  "end": 45.622
+ },
+ {
+  "word": "time",
+  "start": 45.662,
+  "end": 45.892
+ },
+ {
+  "word": "to",
+  "start": 45.932,
+  "end": 46.069
+ },
+ {
+  "word": "act.",
+  "start": 46.109,
+  "end": 46.339
+ },
+ {
+  "word": "Wounded",
+  "start": 46.339,
+  "end": 46.674
+ },
+ {
+  "word": "twice,",
+  "start": 46.714,
+  "end": 47.007
+ },
+ {
+  "word": "Stubby",
+  "start": 47.047,
+  "end": 47.341
+ },
+ {
+  "word": "recovered,",
+  "start": 47.381,
+  "end": 47.841
+ },
+ {
+  "word": "comforted",
+  "start": 47.881,
+  "end": 48.3
+ },
+ {
+  "word": "soldiers",
+  "start": 48.34,
+  "end": 48.717
+ },
+ {
+  "word": "in",
+  "start": 48.757,
+  "end": 48.883
+ },
+ {
+  "word": "hospital,",
+  "start": 48.923,
+  "end": 49.342
+ },
+ {
+  "word": "and",
+  "start": 49.382,
+  "end": 49.549
+ },
+ {
+  "word": "returned",
+  "start": 49.589,
+  "end": 49.966
+ },
+ {
+  "word": "to",
+  "start": 50.006,
+  "end": 50.132
+ },
+ {
+  "word": "duty",
+  "start": 50.172,
+  "end": 50.381
+ },
+ {
+  "word": "across",
+  "start": 50.421,
+  "end": 50.714
+ },
+ {
+  "word": "seventeen",
+  "start": 50.754,
+  "end": 51.173
+ },
+ {
+  "word": "battles.",
+  "start": 51.213,
+  "end": 51.59
+ },
+ {
+  "word": "After",
+  "start": 51.59,
+  "end": 51.871
+ },
+ {
+  "word": "the",
+  "start": 51.911,
+  "end": 52.098
+ },
+ {
+  "word": "war",
+  "start": 52.138,
+  "end": 52.325
+ },
+ {
+  "word": "he",
+  "start": 52.365,
+  "end": 52.506
+ },
+ {
+  "word": "led",
+  "start": 52.546,
+  "end": 52.733
+ },
+ {
+  "word": "parades,",
+  "start": 52.773,
+  "end": 53.194
+ },
+ {
+  "word": "wore",
+  "start": 53.234,
+  "end": 53.468
+ },
+ {
+  "word": "a",
+  "start": 53.508,
+  "end": 53.602
+ },
+ {
+  "word": "blanket",
+  "start": 53.642,
+  "end": 54.016
+ },
+ {
+  "word": "of",
+  "start": 54.056,
+  "end": 54.196
+ },
+ {
+  "word": "medals,",
+  "start": 54.236,
+  "end": 54.611
+ },
+ {
+  "word": "and",
+  "start": 54.651,
+  "end": 54.838
+ },
+ {
+  "word": "met",
+  "start": 54.878,
+  "end": 55.065
+ },
+ {
+  "word": "three",
+  "start": 55.105,
+  "end": 55.386
+ },
+ {
+  "word": "presidents.",
+  "start": 55.426,
+  "end": 55.988
+ },
+ {
+  "word": "Stubby",
+  "start": 55.988,
+  "end": 56.302
+ },
+ {
+  "word": "died",
+  "start": 56.342,
+  "end": 56.567
+ },
+ {
+  "word": "in",
+  "start": 56.607,
+  "end": 56.742
+ },
+ {
+  "word": "nineteen",
+  "start": 56.782,
+  "end": 57.187
+ },
+ {
+  "word": "twenty-six,",
+  "start": 57.227,
+  "end": 57.767
+ },
+ {
+  "word": "but",
+  "start": 57.807,
+  "end": 57.987
+ },
+ {
+  "word": "his",
+  "start": 58.027,
+  "end": 58.207
+ },
+ {
+  "word": "medal",
+  "start": 58.247,
+  "end": 58.517
+ },
+ {
+  "word": "blanket",
+  "start": 58.557,
+  "end": 58.916
+ },
+ {
+  "word": "still",
+  "start": 58.956,
+  "end": 59.226
+ },
+ {
+  "word": "rests",
+  "start": 59.266,
+  "end": 59.536
+ },
+ {
+  "word": "at",
+  "start": 59.576,
+  "end": 59.711
+ },
+ {
+  "word": "the",
+  "start": 59.751,
+  "end": 59.931
+ },
+ {
+  "word": "Smithsonian.",
+  "start": 59.971,
+  "end": 60.556
+ },
+ {
+  "word": "The",
+  "start": 60.556,
+  "end": 60.74
+ },
+ {
+  "word": "stray",
+  "start": 60.78,
+  "end": 61.056
+ },
+ {
+  "word": "nobody",
+  "start": 61.096,
+  "end": 61.417
+ },
+ {
+  "word": "was",
+  "start": 61.457,
+  "end": 61.641
+ },
+ {
+  "word": "allowed",
+  "start": 61.681,
+  "end": 62.049
+ },
+ {
+  "word": "to",
+  "start": 62.089,
+  "end": 62.227
+ },
+ {
+  "word": "keep",
+  "start": 62.267,
+  "end": 62.497
+ },
+ {
+  "word": "had",
+  "start": 62.537,
+  "end": 62.721
+ },
+ {
+  "word": "become",
+  "start": 62.761,
+  "end": 63.083
+ },
+ {
+  "word": "the",
+  "start": 63.123,
+  "end": 63.307
+ },
+ {
+  "word": "soldier",
+  "start": 63.347,
+  "end": 63.715
+ },
+ {
+  "word": "everybody",
+  "start": 63.755,
+  "end": 64.215
+ },
+ {
+  "word": "saluted.",
+  "start": 64.255,
+  "end": 64.669
+ }
+]

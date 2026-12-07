@@ -1,0 +1,13 @@
+{
+ "duration_s": 64.669,
+ "flash": [117, 121],
+ "fps": 30,
+ "note": "1 hook parade golden salute, 2 Yale camp stray, 3 drills salute, 4 ship coal bin, 5 deck salute CO, 6 trench sniff gas, 7 barking race wake, 8 spy mapping creep, 9 chase grab hold, 10 smoke alarm home analogy, 11 hospital golden, 12 parade medals presidents golden, 13 museum blanket, 14 golden callback salute",
+ "shots": [
+  {"id": 1, "a": 0, "b": 117}, {"id": 2, "a": 117, "b": 274}, {"id": 3, "a": 274, "b": 401},
+  {"id": 4, "a": 401, "b": 547}, {"id": 5, "a": 547, "b": 658}, {"id": 6, "a": 658, "b": 792},
+  {"id": 7, "a": 792, "b": 924}, {"id": 8, "a": 924, "b": 1081}, {"id": 9, "a": 1081, "b": 1213},
+  {"id": 10, "a": 1213, "b": 1390}, {"id": 11, "a": 1390, "b": 1548}, {"id": 12, "a": 1548, "b": 1680},
+  {"id": 13, "a": 1680, "b": 1817}, {"id": 14, "a": 1817, "b": 1941}
+ ]
+}
